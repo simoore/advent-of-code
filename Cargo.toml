@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = [ "aoc-2025-10a",
+    "aoc-2025-1a", 
+    "aoc-2025-1b", 
+    "aoc-2025-2a", 
+    "aoc-2025-2b", 
+    "aoc-2025-3a", 
+    "aoc-2025-3b", 
+    "aoc-2025-4a", 
+    "aoc-2025-4b", 
+    "aoc-2025-5a"
+, "aoc-2025-5b", "aoc-2025-6a", "aoc-2025-6b", "aoc-2025-7a", "aoc-2025-7b", "aoc-2025-8a", "aoc-2025-8b", "aoc-2025-9a", "aoc-2025-9b"]
